@@ -1,0 +1,40 @@
+
+                <button type="submit" style="width: 100%; background-color: #5a6d4a; color: white; border: none; padding: 12px; font-size: 1.1rem;
+            border-radius: 8px; cursor: pointer; font-weight: 700; transition: background-color 0.3s ease;">
+                    Enviar Doação
+                </button>
+            </form>
+        </section>
+
+        <section id="dicas" style="display:none; max-width: 700px; margin: 0 auto; padding: 20px; background: #6b8e23; /* bege claro */
+    border-radius: 8px; box-shadow: 0 4px 8px rgba(77, 104, 83, 0.15); /* sombra verde musgo suave */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #ffffff;">
+            <h2
+                style="color: #ffffff; font-weight: 700; margin-bottom: 15px; border-bottom: 2px solid #a17c6b; padding-bottom: 8px;">
+                Dicas e Informações
+            </h2>
+            <ul style="list-style-type: disc; padding-left: 20px; line-height: 1.6; font-size: 1.1rem; color: #ffffff;">
+                <li>Armazene alimentos corretamente para evitar desperdícios.</li>
+                <li>Doe roupas em bom estado, limpas e apropriadas para a estação.</li>
+                <li>Produtos de higiene devem estar lacrados e dentro do prazo de validade.</li>
+                <li>Entre em contato com as famílias para entender suas necessidades específicas.</li>
+                <li>Seja transparente e seguro na entrega das doações.</li>
+            </ul>
+        </section>
+
+
+        <script>
+            function showSection(id) {
+                const sections = document.querySelectorAll('main > section');
+                sections.forEach(sec => {
+                    sec.style.display = sec.id === id ? 'block' : 'none';
+                });
+            }
+
+            // Mostrar página inicial por padrão
+            showSection('home');
+        </script>
+
+</body>
+
+</html>

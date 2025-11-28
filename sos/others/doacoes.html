@@ -1,0 +1,54 @@
+_<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>SOS Comunidade - Formulário de Doações</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="familias.html">Cadastro Famílias</a>
+        <a href="doadores.html">Cadastro Doadores</a>
+        <a href="doacoes.html">Formulário Doações</a>
+        <a href="dicas.html">Dicas e Informações</a>
+    </nav>
+
+    <main>
+        <section id="doacoes" class="form-section">
+            <h2>
+                Formulário de Doações
+            </h2>
+            <form>
+                <label for="tipo-doacao-form">Tipo de Doação:</label>
+                <select id="tipo-doacao-form" name="tipo-doacao-form" required>
+                    <option value="">Selecione</option>
+                    <option value="alimentos">Alimentos</option>
+                    <option value="roupas">Roupas</option>
+                    <option value="higiene">Produtos de Higiene</option>
+                    <option value="outros">Outros</option>
+                </select>
+
+                <label for="descricao-doacao">Descrição e Quantidade:</label>
+                <textarea id="descricao-doacao" name="descricao-doacao" rows="4" required></textarea>
+
+                <label for="preferencia-contato">Preferência de Contato:</label>
+                <select id="preferencia-contato" name="preferencia-contato" required>
+                    <option value="">Selecione</option>
+                    <option value="email">Email</option>
+                    <option value="telefone">Telefone</option>
+                </select>
+
+                <button type="submit">
+                    Enviar Doação
+                </button>
+            </form>
+        </section>
+    </main>
+
+</body>
+
+</html>_

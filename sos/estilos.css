@@ -1,0 +1,158 @@
+_body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f3daa7;
+    /* Bege pastel */
+    color: #3a3a3a;
+}
+
+nav {
+    background-color: #6b8e23;
+    /* Verde musgo pastel */
+    padding: 18px 25px;
+    display: flex;
+    gap: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    font-weight: 600;
+    border-bottom: 3px solid #cd7f32;
+    /* Terracota pastel */
+}
+
+nav a {
+    color: #f5f1e9;
+    /* Bege pastel para contraste */
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+
+}
+
+nav a:hover {
+    color: #cd7f32;
+    /* Terracota pastel */
+    text-shadow: 0 0 6px #cd7f32;
+}
+
+main {
+    padding: 30px 20px;
+    max-width: 750px;
+    margin: 40px auto;
+}
+
+section {
+    background: #fff8f0;
+    /* bege claro bem suave */
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(107, 142, 35, 0.15);
+    padding: 30px 35px;
+    margin-bottom: 35px;
+    color: #444;
+}
+
+h1,
+h2 {
+    color: #6b8e23;
+    /* Verde musgo */
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2rem;
+    border-bottom: 3px solid #cd7f32;
+    /* terracota */
+    padding-bottom: 12px;
+}
+
+p,
+label,
+ul {
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    padding: 12px 15px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1.8px solid #cd7f32;
+    /* terracota */
+    background-color: #f9f5f0;
+    /* bege bem claro */
+    transition: border-color 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #6b8e23;
+    /* verde musgo */
+    outline: none;
+    box-shadow: 0 0 8px #6b8e23aa;
+}
+
+button {
+    width: 170px;
+    padding: 14px 0;
+    background-color: #6b8e23;
+    /* verde musgo */
+    color: #f5f1e9;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.15rem;
+    align-self: flex-start;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    background-color: #556b1a;
+    /* verde musgo mais escuro */
+    box-shadow: 0 4px 12px rgba(85, 107, 26, 0.7);
+}
+
+ul {
+    padding-left: 25px;
+    color: #5b5b3d;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+section {
+    padding: 20px 20px;
+}
+
+button {
+    width: 100%;
+}
+
